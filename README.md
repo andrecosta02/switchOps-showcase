@@ -64,7 +64,7 @@ Tema claro e noturno, e tela adaptada ao celular.
 
 ## Sobre o projeto
 
-Criado por [André Costa](https://github.com/andrecosta02), desenvolvedor de sistemas especializado em Protheus (ADVPL). As funcionalidades e os requisitos foram definidos por mim, a partir da rotina de administração de ambiente Protheus, e o desenvolvimento contou com apoio de IA (Claude).
+Criado por [André Costa](https://github.com/andrecosta02), desenvolvedor de sistemas especializado em Protheus (ADVPL). As funcionalidades e os requisitos foram definidos por mim, a partir da rotina de administração de ambiente Protheus.
 
 ## Contato
 
